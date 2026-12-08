@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#edf2eb" />
+    <meta name="description" content="Temukan UMKM lokal paling dekat denganmu bersama Findloc." />
+    <link rel="icon" type="image/png" href="/findloc-logo.png" />
+    <title>Findloc — Temukan yang dekat, dukung yang lokal</title>
+    <script>
+      const savedTheme = localStorage.getItem('findloc-theme') === 'dark' ? 'dark' : 'light';
+      document.documentElement.dataset.theme = savedTheme;
+      document.querySelector('meta[name="theme-color"]').setAttribute('content', savedTheme === 'dark' ? '#171d1a' : '#edf2eb');
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
